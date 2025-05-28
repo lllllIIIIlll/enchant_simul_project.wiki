@@ -1,4 +1,4 @@
-1. 소개 (Introduction)
+# 1. 소개 (Introduction)
 2. 기능 요약 (Features)
 3. 강화 시스템 개요 (Enchant System Overview)
 4. 시뮬레이션 로직 (Simulation Logic)
