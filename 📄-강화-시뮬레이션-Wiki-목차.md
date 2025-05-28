@@ -7,7 +7,7 @@
 ##  2. 기능 요약 (Features)
  - 강화 성공/실패 확률 커스터마이징
  - 실패 시 파괴 여부 설정
- - 미니게임
+ - 미니게임 선택을 통해 확률  ( dddddd    수정  dddddd )
  - 성공률 및 자원 소비량 시각화
  
  ---
@@ -31,7 +31,8 @@
  
  ---
 ##  5. 사용법 (Usage Guide)
- 
+ ( dddddd    수정  dddddd )  
+ ( dddddd    수정  dddddd )  
  
  ---
 ##  6. 설치 및 실행 (Installation & Execution)
