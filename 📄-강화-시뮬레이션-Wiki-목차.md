@@ -1,5 +1,5 @@
 # 1. 소개 (Introduction)
-
+ 이 프로젝트는 게임에서 흔히 볼 수 있는 장비 강화 시스템을 
 # 2. 기능 요약 (Features)
 
 # 3. 강화 시스템 개요 (Enchant System Overview)
