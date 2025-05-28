@@ -62,5 +62,6 @@
  ---
 ##  9. 참고자료 및 라이센스
  - 참고 게임 시스템: [MapleStory](https://maplestory.nexon.com)  
+ - GUI/게임 시뮬레이션: [pygame](https://www.pygame.org)
  
  ---
