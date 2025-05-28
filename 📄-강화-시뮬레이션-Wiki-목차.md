@@ -20,19 +20,37 @@
  |----------------|------------|---------|
  | +1 → +2        | 95%       | 유지     |
  | +10 → +11        | 55%       | 유지 |
- | +15 → +16      | 30%       | 파괴 가능성 |
+ | +15 → +16      | 30%       | **파괴 가능성** |
 
  ---
 ##  4. 시뮬레이션 로직 (Simulation Logic)
- 
+ - 각 단계별로 성공 확률에 따라 강화 성공 여부 결정
+ - 실패 시 설정된 페널티 적용 (유지 / 파괴)
+ - 목표 단계에 도달할 때까지 반복
  
  ---
 ##  5. 사용법 (Usage Guide)
-
+ 
+ 
+ ---
 ##  6. 설치 및 실행 (Installation & Execution)
-
+ **bash**
+ 
+ git clone https://github.com/lllllIIIIlll/enchant_simul_project
+ cd enchant_simul_project
+ pip install pygame
+ python game.py
+ 
+ ---
 ##  7. 기여 방법 (Contributing)
-
+ 
+ 
+ ---
 ##  8. FAQ
-
+ 
+ 
+ ---
 ##  9. 참고자료 및 라이센스
+ 
+ 
+ ---
