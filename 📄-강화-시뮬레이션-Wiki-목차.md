@@ -36,10 +36,10 @@
 ##  6. 설치 및 실행 (Installation & Execution)
  **bash**
  
- git clone https://github.com/lllllIIIIlll/enchant_simul_project
- cd enchant_simul_project
- pip install pygame
- python game.py
+ git clone https://github.com/lllllIIIIlll/enchant_simul_project  
+ cd enchant_simul_project  
+ pip install pygame  
+ python game.py  
  
  ---
 ##  7. 기여 방법 (Contributing)
